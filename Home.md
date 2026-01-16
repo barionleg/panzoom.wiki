@@ -4,6 +4,7 @@ panzoom ISOCAUNUC
 
 https://barionleg.github.io/panzoom/demo/attach-via-script.html
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c22ef5da-c732-4b1e-a2b9-344006684b8a" />
 
 
 
